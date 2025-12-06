@@ -26,3 +26,6 @@ def customer_deleted_handler(sender, instance, **kwargs):
 
 def demo():
     print("akhil")
+
+def demo1():
+    print("akhil1")
