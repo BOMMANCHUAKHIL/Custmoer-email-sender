@@ -23,3 +23,6 @@ def customer_deleted_handler(sender, instance, **kwargs):
     Signal handler for when a Customer is deleted
     """
     print(f"Customer deleted: {instance.name}")
+
+def demo():
+    print("akhil")
