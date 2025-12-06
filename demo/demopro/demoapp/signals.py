@@ -26,3 +26,5 @@ def customer_deleted_handler(sender, instance, **kwargs):
 
 def demo():
     print("akhil")
+def demo2():
+    print("akhil after commiting i am going to the master")
